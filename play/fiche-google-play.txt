@@ -1,0 +1,15 @@
+Nom : MIAM BOX
+Description courte : Minuteurs et doseurs pour cuisiner simplement, sans prise de tête.
+Description longue :
+MIAM BOX te donne les bons outils pour préparer un repas quand tu es seul à la maison. Choisis un minuteur pour tes œufs, calcule les quantités de pâtes, adapte les portions au nombre de personnes et retrouve les repères de cuisson des viandes et poissons. Une interface compacte et colorée, des conseils de sécurité accessibles et des outils qui fonctionnent sans connexion.
+Les temps de cuisson sont indicatifs : surveille la préparation, respecte les consignes sur l’emballage et vérifie la cuisson à cœur. Demande à un adulte si tu n’es pas à l’aise.
+
+Catégorie proposée : Style de vie
+Tarif proposé : Gratuite
+Public prévu : adolescents 13–17 ans ; confirmer les tranches ciblées réelles avant de répondre au questionnaire.
+Publicité : aucune dans cette version
+Compte : aucun
+Collecte ou partage de données par l'application Android : aucun dans le code de cette version ; vérifier et confirmer dans Play Console.
+Politique de confidentialité : https://hellxbone.github.io/MIAM-BOX/privacy.html (après activation GitHub Pages)
+Contact de l'éditeur : à compléter dans la Play Console par l'éditeur.
+Captures : à prendre directement sur un appareil Android une fois le paquet de test validé.

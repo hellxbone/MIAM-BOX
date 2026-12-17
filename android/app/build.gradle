@@ -1,0 +1,45 @@
+plugins {
+    id 'com.android.application'
+}
+android {
+    namespace 'com.hellxbone.miambox'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'com.hellxbone.miambox'
+        minSdk 24
+        targetSdk 36
+        versionCode 1
+        versionName '1.0.0'
+    }
+    sourceSets {
+        main {
+            assets.srcDirs = ['../../docs']
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    // Ne jamais versionner le keystore ou ses mots de passe.
+    signingConfigs {
+        if (System.getenv('MIAM_KEYSTORE_FILE')) {
+            release {
+                storeFile file(System.getenv('MIAM_KEYSTORE_FILE'))
+                storePassword System.getenv('MIAM_STORE_PASSWORD')
+                keyAlias System.getenv('MIAM_KEY_ALIAS')
+                keyPassword System.getenv('MIAM_KEY_PASSWORD')
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (System.getenv('MIAM_KEYSTORE_FILE')) {
+                signingConfig signingConfigs.release
+            }
+        }
+    }
+}
+dependencies {
+    implementation 'androidx.webkit:webkit:1.13.0'
+}
